@@ -1,0 +1,4 @@
+-e .
+transformers==4.57.0
+torch==2.15.0
+streamlit==1.68.0

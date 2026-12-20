@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tauturu-tata"
+version = "0.1.0"
+description = "Restoring macrons and glottal stops in Cook Islands Māori text."
+readme = "README.md"
+requires-python = ">=3.9"
+# keeps the package from being uploaded to PyPI by accident
+classifiers = ["Private :: Do Not Upload"]
+dependencies = [
+    "streamlit==1.68.0",
+    "transformers==4.57.0",
+    "accelerate==1.10.1",
+    "nltk",
+    "numpy",
+    "pandas",
+    "torch",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
