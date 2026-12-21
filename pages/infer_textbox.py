@@ -3,9 +3,9 @@ from tauturu_tata.byt5_model import ByT5Model
 from tauturu_tata.user_settings import UserSettings
 
 
-@st.cache_data
+@st.cache_resource
 def load_model() -> ByT5Model:
-    return ByT5Model('models/byt5-small')
+    return ByT5Model('model-onnx')
 
 st.write("Predict diacritics from entered text")
 with st.form("Submit"):
