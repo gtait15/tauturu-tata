@@ -7,17 +7,17 @@ name = "tauturu-tata"
 version = "0.1.0"
 description = "Restoring macrons and glottal stops in Cook Islands Māori text."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.12,<3.13"
 # keeps the package from being uploaded to PyPI by accident
 classifiers = ["Private :: Do Not Upload"]
 dependencies = [
     "streamlit==1.68.0",
     "transformers==4.57.0",
     "accelerate==1.10.1",
-    "nltk",
-    "numpy",
-    "pandas",
-    "torch",
+    "optimum-onnx[onnxruntime]",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "torch>=2.2",
 ]
 
 [tool.setuptools.packages.find]
