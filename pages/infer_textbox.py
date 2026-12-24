@@ -1,11 +1,7 @@
 import streamlit as st
-from tauturu_tata.byt5_model import ByT5Model
+
 from tauturu_tata.user_settings import UserSettings
-
-
-@st.cache_resource
-def load_model() -> ByT5Model:
-    return ByT5Model('model-onnx')
+from tauturu_tata.caches import load_model
 
 st.write("Predict diacritics from entered text")
 with st.form("Submit"):
